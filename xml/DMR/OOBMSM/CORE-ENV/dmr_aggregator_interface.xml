@@ -52,6 +52,20 @@
 			</TransFormParameters>
 			<transform>$parameter_0 * 16.67 </transform>
 		</TransFormation>
+		<TransFormation name="core_current_frequency" transformID="core_current_frequency">
+			<output_dataclass>float</output_dataclass>
+			<TransFormParameters>
+				<parameterName>parameter_0</parameterName>
+			</TransFormParameters>
+			<transform>$parameter_0 * 16.67 </transform>
+		</TransFormation>
+		<TransFormation name="core_current_voltage" transformID="core_current_voltage">
+			<output_dataclass>float</output_dataclass>
+			<TransFormParameters>
+				<parameterName>parameter_0</parameterName>
+			</TransFormParameters>
+			<transform>$parameter_0 * 2.5 </transform>
+		</TransFormation>
 		<TransFormation name="passthru" transformID="passthru">
 			<output_dataclass>integer</output_dataclass>
 			<TransFormParameters>
@@ -66,7 +80,7 @@
 	<TELI:uniqueid>14302515</TELI:uniqueid>
 	<TELI:NDA>Public</TELI:NDA>
 	<TELI:samplePeriod>10</TELI:samplePeriod>
-	<TELI:revisionDate>2026-04-22</TELI:revisionDate>
+	<TELI:revisionDate>2026-11-16</TELI:revisionDate>
 	<TELI:AggregatorSamples>
 		<TELI:T_AggregatorSample sampleName="MOD_0_C0_FREQ_HIST_R0" sampleGroup="MOD_0_C0_FREQ_HIST_R0_R1" datatypeIDREF="tcore_time" sampleID="0">
 			<TELI:description>Frequency histogram range 0 (core in C6) counter for module 0 core 0</TELI:description>
@@ -26125,7 +26139,7 @@
 					<sampleIDREF>MOD_0_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_0_C1_FREQ" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2369">
 			<TELI:description>Current frequency for module 0 core 1</TELI:description>
@@ -26136,7 +26150,7 @@
 					<sampleIDREF>MOD_0_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_1_C0_FREQ" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2370">
 			<TELI:description>Current frequency for module 1 core 0</TELI:description>
@@ -26147,7 +26161,7 @@
 					<sampleIDREF>MOD_1_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_1_C1_FREQ" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2371">
 			<TELI:description>Current frequency for module 1 core 1</TELI:description>
@@ -26158,7 +26172,7 @@
 					<sampleIDREF>MOD_1_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_2_C0_FREQ" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2372">
 			<TELI:description>Current frequency for module 2 core 0</TELI:description>
@@ -26169,7 +26183,7 @@
 					<sampleIDREF>MOD_2_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_2_C1_FREQ" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2373">
 			<TELI:description>Current frequency for module 2 core 1</TELI:description>
@@ -26180,7 +26194,7 @@
 					<sampleIDREF>MOD_2_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_3_C0_FREQ" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2374">
 			<TELI:description>Current frequency for module 3 core 0</TELI:description>
@@ -26191,7 +26205,7 @@
 					<sampleIDREF>MOD_3_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_3_C1_FREQ" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2375">
 			<TELI:description>Current frequency for module 3 core 1</TELI:description>
@@ -26202,7 +26216,7 @@
 					<sampleIDREF>MOD_3_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_4_C0_FREQ" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2376">
 			<TELI:description>Current frequency for module 4 core 0</TELI:description>
@@ -26213,7 +26227,7 @@
 					<sampleIDREF>MOD_4_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_4_C1_FREQ" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2377">
 			<TELI:description>Current frequency for module 4 core 1</TELI:description>
@@ -26224,7 +26238,7 @@
 					<sampleIDREF>MOD_4_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_5_C0_FREQ" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2378">
 			<TELI:description>Current frequency for module 5 core 0</TELI:description>
@@ -26235,7 +26249,7 @@
 					<sampleIDREF>MOD_5_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_5_C1_FREQ" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2379">
 			<TELI:description>Current frequency for module 5 core 1</TELI:description>
@@ -26246,7 +26260,7 @@
 					<sampleIDREF>MOD_5_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_6_C0_FREQ" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2380">
 			<TELI:description>Current frequency for module 6 core 0</TELI:description>
@@ -26257,7 +26271,7 @@
 					<sampleIDREF>MOD_6_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_6_C1_FREQ" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2381">
 			<TELI:description>Current frequency for module 6 core 1</TELI:description>
@@ -26268,7 +26282,7 @@
 					<sampleIDREF>MOD_6_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_7_C0_FREQ" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2382">
 			<TELI:description>Current frequency for module 7 core 0</TELI:description>
@@ -26279,7 +26293,7 @@
 					<sampleIDREF>MOD_7_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_7_C1_FREQ" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2383">
 			<TELI:description>Current frequency for module 7 core 1</TELI:description>
@@ -26290,7 +26304,7 @@
 					<sampleIDREF>MOD_7_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_8_C0_FREQ" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2384">
 			<TELI:description>Current frequency for module 8 core 0</TELI:description>
@@ -26301,7 +26315,7 @@
 					<sampleIDREF>MOD_8_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_8_C1_FREQ" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2385">
 			<TELI:description>Current frequency for module 8 core 1</TELI:description>
@@ -26312,7 +26326,7 @@
 					<sampleIDREF>MOD_8_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_9_C0_FREQ" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2386">
 			<TELI:description>Current frequency for module 9 core 0</TELI:description>
@@ -26323,7 +26337,7 @@
 					<sampleIDREF>MOD_9_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_9_C1_FREQ" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2387">
 			<TELI:description>Current frequency for module 9 core 1</TELI:description>
@@ -26334,7 +26348,7 @@
 					<sampleIDREF>MOD_9_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_10_C0_FREQ" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2388">
 			<TELI:description>Current frequency for module 10 core 0</TELI:description>
@@ -26345,7 +26359,7 @@
 					<sampleIDREF>MOD_10_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_10_C1_FREQ" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2389">
 			<TELI:description>Current frequency for module 10 core 1</TELI:description>
@@ -26356,7 +26370,7 @@
 					<sampleIDREF>MOD_10_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_11_C0_FREQ" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2390">
 			<TELI:description>Current frequency for module 11 core 0</TELI:description>
@@ -26367,7 +26381,7 @@
 					<sampleIDREF>MOD_11_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_11_C1_FREQ" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2391">
 			<TELI:description>Current frequency for module 11 core 1</TELI:description>
@@ -26378,7 +26392,7 @@
 					<sampleIDREF>MOD_11_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_12_C0_FREQ" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2392">
 			<TELI:description>Current frequency for module 12 core 0</TELI:description>
@@ -26389,7 +26403,7 @@
 					<sampleIDREF>MOD_12_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_12_C1_FREQ" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2393">
 			<TELI:description>Current frequency for module 12 core 1</TELI:description>
@@ -26400,7 +26414,7 @@
 					<sampleIDREF>MOD_12_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_13_C0_FREQ" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2394">
 			<TELI:description>Current frequency for module 13 core 0</TELI:description>
@@ -26411,7 +26425,7 @@
 					<sampleIDREF>MOD_13_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_13_C1_FREQ" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2395">
 			<TELI:description>Current frequency for module 13 core 1</TELI:description>
@@ -26422,7 +26436,7 @@
 					<sampleIDREF>MOD_13_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_14_C0_FREQ" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2396">
 			<TELI:description>Current frequency for module 14 core 0</TELI:description>
@@ -26433,7 +26447,7 @@
 					<sampleIDREF>MOD_14_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_14_C1_FREQ" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2397">
 			<TELI:description>Current frequency for module 14 core 1</TELI:description>
@@ -26444,7 +26458,7 @@
 					<sampleIDREF>MOD_14_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_15_C0_FREQ" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2398">
 			<TELI:description>Current frequency for module 15 core 0</TELI:description>
@@ -26455,7 +26469,7 @@
 					<sampleIDREF>MOD_15_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_15_C1_FREQ" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2399">
 			<TELI:description>Current frequency for module 15 core 1</TELI:description>
@@ -26466,7 +26480,7 @@
 					<sampleIDREF>MOD_15_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_16_C0_FREQ" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2400">
 			<TELI:description>Current frequency for module 16 core 0</TELI:description>
@@ -26477,7 +26491,7 @@
 					<sampleIDREF>MOD_16_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_16_C1_FREQ" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2401">
 			<TELI:description>Current frequency for module 16 core 1</TELI:description>
@@ -26488,7 +26502,7 @@
 					<sampleIDREF>MOD_16_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_17_C0_FREQ" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2402">
 			<TELI:description>Current frequency for module 17 core 0</TELI:description>
@@ -26499,7 +26513,7 @@
 					<sampleIDREF>MOD_17_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_17_C1_FREQ" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2403">
 			<TELI:description>Current frequency for module 17 core 1</TELI:description>
@@ -26510,7 +26524,7 @@
 					<sampleIDREF>MOD_17_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_18_C0_FREQ" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2404">
 			<TELI:description>Current frequency for module 18 core 0</TELI:description>
@@ -26521,7 +26535,7 @@
 					<sampleIDREF>MOD_18_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_18_C1_FREQ" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2405">
 			<TELI:description>Current frequency for module 18 core 1</TELI:description>
@@ -26532,7 +26546,7 @@
 					<sampleIDREF>MOD_18_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_19_C0_FREQ" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2406">
 			<TELI:description>Current frequency for module 19 core 0</TELI:description>
@@ -26543,7 +26557,7 @@
 					<sampleIDREF>MOD_19_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_19_C1_FREQ" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2407">
 			<TELI:description>Current frequency for module 19 core 1</TELI:description>
@@ -26554,7 +26568,7 @@
 					<sampleIDREF>MOD_19_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_20_C0_FREQ" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2408">
 			<TELI:description>Current frequency for module 20 core 0</TELI:description>
@@ -26565,7 +26579,7 @@
 					<sampleIDREF>MOD_20_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_20_C1_FREQ" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2409">
 			<TELI:description>Current frequency for module 20 core 1</TELI:description>
@@ -26576,7 +26590,7 @@
 					<sampleIDREF>MOD_20_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_21_C0_FREQ" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2410">
 			<TELI:description>Current frequency for module 21 core 0</TELI:description>
@@ -26587,7 +26601,7 @@
 					<sampleIDREF>MOD_21_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_21_C1_FREQ" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2411">
 			<TELI:description>Current frequency for module 21 core 1</TELI:description>
@@ -26598,7 +26612,7 @@
 					<sampleIDREF>MOD_21_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_22_C0_FREQ" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2412">
 			<TELI:description>Current frequency for module 22 core 0</TELI:description>
@@ -26609,7 +26623,7 @@
 					<sampleIDREF>MOD_22_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_22_C1_FREQ" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2413">
 			<TELI:description>Current frequency for module 22 core 1</TELI:description>
@@ -26620,7 +26634,7 @@
 					<sampleIDREF>MOD_22_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_23_C0_FREQ" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2414">
 			<TELI:description>Current frequency for module 23 core 0</TELI:description>
@@ -26631,7 +26645,7 @@
 					<sampleIDREF>MOD_23_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_23_C1_FREQ" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2415">
 			<TELI:description>Current frequency for module 23 core 1</TELI:description>
@@ -26642,7 +26656,7 @@
 					<sampleIDREF>MOD_23_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_24_C0_FREQ" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2416">
 			<TELI:description>Current frequency for module 24 core 0</TELI:description>
@@ -26653,7 +26667,7 @@
 					<sampleIDREF>MOD_24_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_24_C1_FREQ" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2417">
 			<TELI:description>Current frequency for module 24 core 1</TELI:description>
@@ -26664,7 +26678,7 @@
 					<sampleIDREF>MOD_24_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_25_C0_FREQ" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2418">
 			<TELI:description>Current frequency for module 25 core 0</TELI:description>
@@ -26675,7 +26689,7 @@
 					<sampleIDREF>MOD_25_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_25_C1_FREQ" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2419">
 			<TELI:description>Current frequency for module 25 core 1</TELI:description>
@@ -26686,7 +26700,7 @@
 					<sampleIDREF>MOD_25_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_26_C0_FREQ" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2420">
 			<TELI:description>Current frequency for module 26 core 0</TELI:description>
@@ -26697,7 +26711,7 @@
 					<sampleIDREF>MOD_26_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_26_C1_FREQ" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2421">
 			<TELI:description>Current frequency for module 26 core 1</TELI:description>
@@ -26708,7 +26722,7 @@
 					<sampleIDREF>MOD_26_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_27_C0_FREQ" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2422">
 			<TELI:description>Current frequency for module 27 core 0</TELI:description>
@@ -26719,7 +26733,7 @@
 					<sampleIDREF>MOD_27_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_27_C1_FREQ" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2423">
 			<TELI:description>Current frequency for module 27 core 1</TELI:description>
@@ -26730,7 +26744,7 @@
 					<sampleIDREF>MOD_27_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_28_C0_FREQ" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2424">
 			<TELI:description>Current frequency for module 28 core 0</TELI:description>
@@ -26741,7 +26755,7 @@
 					<sampleIDREF>MOD_28_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_28_C1_FREQ" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2425">
 			<TELI:description>Current frequency for module 28 core 1</TELI:description>
@@ -26752,7 +26766,7 @@
 					<sampleIDREF>MOD_28_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_29_C0_FREQ" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2426">
 			<TELI:description>Current frequency for module 29 core 0</TELI:description>
@@ -26763,7 +26777,7 @@
 					<sampleIDREF>MOD_29_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_29_C1_FREQ" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2427">
 			<TELI:description>Current frequency for module 29 core 1</TELI:description>
@@ -26774,7 +26788,7 @@
 					<sampleIDREF>MOD_29_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_30_C0_FREQ" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2428">
 			<TELI:description>Current frequency for module 30 core 0</TELI:description>
@@ -26785,7 +26799,7 @@
 					<sampleIDREF>MOD_30_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_30_C1_FREQ" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2429">
 			<TELI:description>Current frequency for module 30 core 1</TELI:description>
@@ -26796,7 +26810,7 @@
 					<sampleIDREF>MOD_30_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_31_C0_FREQ" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2430">
 			<TELI:description>Current frequency for module 31 core 0</TELI:description>
@@ -26807,7 +26821,7 @@
 					<sampleIDREF>MOD_31_C0_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_31_C1_FREQ" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_FREQ" datatypeIDREF="tcore_current_frequency" sampleID="2431">
 			<TELI:description>Current frequency for module 31 core 1</TELI:description>
@@ -26818,7 +26832,7 @@
 					<sampleIDREF>MOD_31_C1_FREQ</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>frequency</TELI:transformREF>
+			<TELI:transformREF>core_current_frequency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_0_C0_VOLT" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2432">
 			<TELI:description>Current voltage for module 0 core 0</TELI:description>
@@ -26829,7 +26843,7 @@
 					<sampleIDREF>MOD_0_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_0_C1_VOLT" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2433">
 			<TELI:description>Current voltage for module 0 core 1</TELI:description>
@@ -26840,7 +26854,7 @@
 					<sampleIDREF>MOD_0_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_1_C0_VOLT" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2434">
 			<TELI:description>Current voltage for module 1 core 0</TELI:description>
@@ -26851,7 +26865,7 @@
 					<sampleIDREF>MOD_1_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_1_C1_VOLT" sampleGroup="MOD_0_C0_MOD_0_C1_MOD_1_C0_MOD_1_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2435">
 			<TELI:description>Current voltage for module 1 core 1</TELI:description>
@@ -26862,7 +26876,7 @@
 					<sampleIDREF>MOD_1_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_2_C0_VOLT" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2436">
 			<TELI:description>Current voltage for module 2 core 0</TELI:description>
@@ -26873,7 +26887,7 @@
 					<sampleIDREF>MOD_2_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_2_C1_VOLT" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2437">
 			<TELI:description>Current voltage for module 2 core 1</TELI:description>
@@ -26884,7 +26898,7 @@
 					<sampleIDREF>MOD_2_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_3_C0_VOLT" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2438">
 			<TELI:description>Current voltage for module 3 core 0</TELI:description>
@@ -26895,7 +26909,7 @@
 					<sampleIDREF>MOD_3_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_3_C1_VOLT" sampleGroup="MOD_2_C0_MOD_2_C1_MOD_3_C0_MOD_3_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2439">
 			<TELI:description>Current voltage for module 3 core 1</TELI:description>
@@ -26906,7 +26920,7 @@
 					<sampleIDREF>MOD_3_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_4_C0_VOLT" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2440">
 			<TELI:description>Current voltage for module 4 core 0</TELI:description>
@@ -26917,7 +26931,7 @@
 					<sampleIDREF>MOD_4_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_4_C1_VOLT" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2441">
 			<TELI:description>Current voltage for module 4 core 1</TELI:description>
@@ -26928,7 +26942,7 @@
 					<sampleIDREF>MOD_4_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_5_C0_VOLT" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2442">
 			<TELI:description>Current voltage for module 5 core 0</TELI:description>
@@ -26939,7 +26953,7 @@
 					<sampleIDREF>MOD_5_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_5_C1_VOLT" sampleGroup="MOD_4_C0_MOD_4_C1_MOD_5_C0_MOD_5_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2443">
 			<TELI:description>Current voltage for module 5 core 1</TELI:description>
@@ -26950,7 +26964,7 @@
 					<sampleIDREF>MOD_5_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_6_C0_VOLT" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2444">
 			<TELI:description>Current voltage for module 6 core 0</TELI:description>
@@ -26961,7 +26975,7 @@
 					<sampleIDREF>MOD_6_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_6_C1_VOLT" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2445">
 			<TELI:description>Current voltage for module 6 core 1</TELI:description>
@@ -26972,7 +26986,7 @@
 					<sampleIDREF>MOD_6_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_7_C0_VOLT" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2446">
 			<TELI:description>Current voltage for module 7 core 0</TELI:description>
@@ -26983,7 +26997,7 @@
 					<sampleIDREF>MOD_7_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_7_C1_VOLT" sampleGroup="MOD_6_C0_MOD_6_C1_MOD_7_C0_MOD_7_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2447">
 			<TELI:description>Current voltage for module 7 core 1</TELI:description>
@@ -26994,7 +27008,7 @@
 					<sampleIDREF>MOD_7_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_8_C0_VOLT" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2448">
 			<TELI:description>Current voltage for module 8 core 0</TELI:description>
@@ -27005,7 +27019,7 @@
 					<sampleIDREF>MOD_8_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_8_C1_VOLT" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2449">
 			<TELI:description>Current voltage for module 8 core 1</TELI:description>
@@ -27016,7 +27030,7 @@
 					<sampleIDREF>MOD_8_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_9_C0_VOLT" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2450">
 			<TELI:description>Current voltage for module 9 core 0</TELI:description>
@@ -27027,7 +27041,7 @@
 					<sampleIDREF>MOD_9_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_9_C1_VOLT" sampleGroup="MOD_8_C0_MOD_8_C1_MOD_9_C0_MOD_9_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2451">
 			<TELI:description>Current voltage for module 9 core 1</TELI:description>
@@ -27038,7 +27052,7 @@
 					<sampleIDREF>MOD_9_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_10_C0_VOLT" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2452">
 			<TELI:description>Current voltage for module 10 core 0</TELI:description>
@@ -27049,7 +27063,7 @@
 					<sampleIDREF>MOD_10_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_10_C1_VOLT" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2453">
 			<TELI:description>Current voltage for module 10 core 1</TELI:description>
@@ -27060,7 +27074,7 @@
 					<sampleIDREF>MOD_10_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_11_C0_VOLT" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2454">
 			<TELI:description>Current voltage for module 11 core 0</TELI:description>
@@ -27071,7 +27085,7 @@
 					<sampleIDREF>MOD_11_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_11_C1_VOLT" sampleGroup="MOD_10_C0_MOD_10_C1_MOD_11_C0_MOD_11_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2455">
 			<TELI:description>Current voltage for module 11 core 1</TELI:description>
@@ -27082,7 +27096,7 @@
 					<sampleIDREF>MOD_11_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_12_C0_VOLT" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2456">
 			<TELI:description>Current voltage for module 12 core 0</TELI:description>
@@ -27093,7 +27107,7 @@
 					<sampleIDREF>MOD_12_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_12_C1_VOLT" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2457">
 			<TELI:description>Current voltage for module 12 core 1</TELI:description>
@@ -27104,7 +27118,7 @@
 					<sampleIDREF>MOD_12_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_13_C0_VOLT" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2458">
 			<TELI:description>Current voltage for module 13 core 0</TELI:description>
@@ -27115,7 +27129,7 @@
 					<sampleIDREF>MOD_13_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_13_C1_VOLT" sampleGroup="MOD_12_C0_MOD_12_C1_MOD_13_C0_MOD_13_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2459">
 			<TELI:description>Current voltage for module 13 core 1</TELI:description>
@@ -27126,7 +27140,7 @@
 					<sampleIDREF>MOD_13_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_14_C0_VOLT" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2460">
 			<TELI:description>Current voltage for module 14 core 0</TELI:description>
@@ -27137,7 +27151,7 @@
 					<sampleIDREF>MOD_14_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_14_C1_VOLT" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2461">
 			<TELI:description>Current voltage for module 14 core 1</TELI:description>
@@ -27148,7 +27162,7 @@
 					<sampleIDREF>MOD_14_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_15_C0_VOLT" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2462">
 			<TELI:description>Current voltage for module 15 core 0</TELI:description>
@@ -27159,7 +27173,7 @@
 					<sampleIDREF>MOD_15_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_15_C1_VOLT" sampleGroup="MOD_14_C0_MOD_14_C1_MOD_15_C0_MOD_15_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2463">
 			<TELI:description>Current voltage for module 15 core 1</TELI:description>
@@ -27170,7 +27184,7 @@
 					<sampleIDREF>MOD_15_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_16_C0_VOLT" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2464">
 			<TELI:description>Current voltage for module 16 core 0</TELI:description>
@@ -27181,7 +27195,7 @@
 					<sampleIDREF>MOD_16_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_16_C1_VOLT" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2465">
 			<TELI:description>Current voltage for module 16 core 1</TELI:description>
@@ -27192,7 +27206,7 @@
 					<sampleIDREF>MOD_16_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_17_C0_VOLT" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2466">
 			<TELI:description>Current voltage for module 17 core 0</TELI:description>
@@ -27203,7 +27217,7 @@
 					<sampleIDREF>MOD_17_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_17_C1_VOLT" sampleGroup="MOD_16_C0_MOD_16_C1_MOD_17_C0_MOD_17_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2467">
 			<TELI:description>Current voltage for module 17 core 1</TELI:description>
@@ -27214,7 +27228,7 @@
 					<sampleIDREF>MOD_17_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_18_C0_VOLT" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2468">
 			<TELI:description>Current voltage for module 18 core 0</TELI:description>
@@ -27225,7 +27239,7 @@
 					<sampleIDREF>MOD_18_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_18_C1_VOLT" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2469">
 			<TELI:description>Current voltage for module 18 core 1</TELI:description>
@@ -27236,7 +27250,7 @@
 					<sampleIDREF>MOD_18_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_19_C0_VOLT" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2470">
 			<TELI:description>Current voltage for module 19 core 0</TELI:description>
@@ -27247,7 +27261,7 @@
 					<sampleIDREF>MOD_19_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_19_C1_VOLT" sampleGroup="MOD_18_C0_MOD_18_C1_MOD_19_C0_MOD_19_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2471">
 			<TELI:description>Current voltage for module 19 core 1</TELI:description>
@@ -27258,7 +27272,7 @@
 					<sampleIDREF>MOD_19_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_20_C0_VOLT" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2472">
 			<TELI:description>Current voltage for module 20 core 0</TELI:description>
@@ -27269,7 +27283,7 @@
 					<sampleIDREF>MOD_20_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_20_C1_VOLT" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2473">
 			<TELI:description>Current voltage for module 20 core 1</TELI:description>
@@ -27280,7 +27294,7 @@
 					<sampleIDREF>MOD_20_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_21_C0_VOLT" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2474">
 			<TELI:description>Current voltage for module 21 core 0</TELI:description>
@@ -27291,7 +27305,7 @@
 					<sampleIDREF>MOD_21_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_21_C1_VOLT" sampleGroup="MOD_20_C0_MOD_20_C1_MOD_21_C0_MOD_21_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2475">
 			<TELI:description>Current voltage for module 21 core 1</TELI:description>
@@ -27302,7 +27316,7 @@
 					<sampleIDREF>MOD_21_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_22_C0_VOLT" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2476">
 			<TELI:description>Current voltage for module 22 core 0</TELI:description>
@@ -27313,7 +27327,7 @@
 					<sampleIDREF>MOD_22_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_22_C1_VOLT" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2477">
 			<TELI:description>Current voltage for module 22 core 1</TELI:description>
@@ -27324,7 +27338,7 @@
 					<sampleIDREF>MOD_22_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_23_C0_VOLT" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2478">
 			<TELI:description>Current voltage for module 23 core 0</TELI:description>
@@ -27335,7 +27349,7 @@
 					<sampleIDREF>MOD_23_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_23_C1_VOLT" sampleGroup="MOD_22_C0_MOD_22_C1_MOD_23_C0_MOD_23_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2479">
 			<TELI:description>Current voltage for module 23 core 1</TELI:description>
@@ -27346,7 +27360,7 @@
 					<sampleIDREF>MOD_23_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_24_C0_VOLT" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2480">
 			<TELI:description>Current voltage for module 24 core 0</TELI:description>
@@ -27357,7 +27371,7 @@
 					<sampleIDREF>MOD_24_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_24_C1_VOLT" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2481">
 			<TELI:description>Current voltage for module 24 core 1</TELI:description>
@@ -27368,7 +27382,7 @@
 					<sampleIDREF>MOD_24_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_25_C0_VOLT" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2482">
 			<TELI:description>Current voltage for module 25 core 0</TELI:description>
@@ -27379,7 +27393,7 @@
 					<sampleIDREF>MOD_25_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_25_C1_VOLT" sampleGroup="MOD_24_C0_MOD_24_C1_MOD_25_C0_MOD_25_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2483">
 			<TELI:description>Current voltage for module 25 core 1</TELI:description>
@@ -27390,7 +27404,7 @@
 					<sampleIDREF>MOD_25_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_26_C0_VOLT" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2484">
 			<TELI:description>Current voltage for module 26 core 0</TELI:description>
@@ -27401,7 +27415,7 @@
 					<sampleIDREF>MOD_26_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_26_C1_VOLT" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2485">
 			<TELI:description>Current voltage for module 26 core 1</TELI:description>
@@ -27412,7 +27426,7 @@
 					<sampleIDREF>MOD_26_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_27_C0_VOLT" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2486">
 			<TELI:description>Current voltage for module 27 core 0</TELI:description>
@@ -27423,7 +27437,7 @@
 					<sampleIDREF>MOD_27_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_27_C1_VOLT" sampleGroup="MOD_26_C0_MOD_26_C1_MOD_27_C0_MOD_27_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2487">
 			<TELI:description>Current voltage for module 27 core 1</TELI:description>
@@ -27434,7 +27448,7 @@
 					<sampleIDREF>MOD_27_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_28_C0_VOLT" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2488">
 			<TELI:description>Current voltage for module 28 core 0</TELI:description>
@@ -27445,7 +27459,7 @@
 					<sampleIDREF>MOD_28_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_28_C1_VOLT" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2489">
 			<TELI:description>Current voltage for module 28 core 1</TELI:description>
@@ -27456,7 +27470,7 @@
 					<sampleIDREF>MOD_28_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_29_C0_VOLT" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2490">
 			<TELI:description>Current voltage for module 29 core 0</TELI:description>
@@ -27467,7 +27481,7 @@
 					<sampleIDREF>MOD_29_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_29_C1_VOLT" sampleGroup="MOD_28_C0_MOD_28_C1_MOD_29_C0_MOD_29_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2491">
 			<TELI:description>Current voltage for module 29 core 1</TELI:description>
@@ -27478,7 +27492,7 @@
 					<sampleIDREF>MOD_29_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_30_C0_VOLT" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2492">
 			<TELI:description>Current voltage for module 30 core 0</TELI:description>
@@ -27489,7 +27503,7 @@
 					<sampleIDREF>MOD_30_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_30_C1_VOLT" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2493">
 			<TELI:description>Current voltage for module 30 core 1</TELI:description>
@@ -27500,7 +27514,7 @@
 					<sampleIDREF>MOD_30_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_31_C0_VOLT" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2494">
 			<TELI:description>Current voltage for module 31 core 0</TELI:description>
@@ -27511,7 +27525,7 @@
 					<sampleIDREF>MOD_31_C0_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_31_C1_VOLT" sampleGroup="MOD_30_C0_MOD_30_C1_MOD_31_C0_MOD_31_C1_VOLT" datatypeIDREF="tcore_current_voltage" sampleID="2495">
 			<TELI:description>Current voltage for module 31 core 1</TELI:description>
@@ -27522,7 +27536,7 @@
 					<sampleIDREF>MOD_31_C1_VOLT</sampleIDREF>
 				</TransFormInput>
 			</TransFormInputs>
-			<TELI:transformREF>voltage</TELI:transformREF>
+			<TELI:transformREF>core_current_voltage</TELI:transformREF>
 		</TELI:T_AggregatorSample>
 		<TELI:T_AggregatorSample sampleName="MOD_0_C0_AGING_VOLT_COMP" sampleGroup="MOD_0_C0_AGING_SENSOR" datatypeIDREF="tvoltage" sampleID="2496">
 			<TELI:description>Aging voltage compensation for module 0 core 0</TELI:description>
