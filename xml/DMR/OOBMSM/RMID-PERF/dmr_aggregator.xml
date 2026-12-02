@@ -20498,7 +20498,7 @@
 		<TELC:description>Groupname 0x2000</TELC:description>
 		<TELC:length>64</TELC:length>
 		<TELC:sample name="AGG_DATA_LOSS_COUNT" datatypeIDREF="tagg_data_loss_count" sampleID="AGG_DATA_LOSS_COUNT">
-			<TELC:description>Running count of processing cycles when the telemetry aggregator was unable to update all samples. Estimated maximum rate of change is 10000 per second. If the actual rate of change is zero, there is no data loss. Otherwise, other samples in this aggregator may report incorrect values for the duration of the data loss.</TELC:description>
+			<TELC:description>Running count of telemetry buffer overflow events. If the count does not change, there is no data loss. Otherwise, other samples in this aggregator may report incorrect values for the duration of the data loss.</TELC:description>
 			<TELC:sampleSubGroup>AGG_DATA_LOSS_COUNT</TELC:sampleSubGroup>
 			<TELC:sampleType>Snapshot</TELC:sampleType>
 			<TELC:size>64</TELC:size>

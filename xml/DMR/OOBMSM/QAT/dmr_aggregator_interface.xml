@@ -45,7 +45,7 @@
 	<TELI:uniqueid>13693726</TELI:uniqueid>
 	<TELI:NDA>Public</TELI:NDA>
 	<TELI:samplePeriod>15</TELI:samplePeriod>
-	<TELI:revisionDate>2026-10-09</TELI:revisionDate>
+	<TELI:revisionDate>2026-11-30</TELI:revisionDate>
 	<TELI:AggregatorSamples>
 		<TELI:T_AggregatorSample sampleName="QAT0_TL_PRT_TRANS_CNT" sampleGroup="QAT0_TL_PRT_TRANS_CNT_MAX_RD_LAT" datatypeIDREF="tqat_counter" sampleID="0">
 			<TELI:description>Count of PCIe partial transactions across all rings of QAT device 0. Counts write splits at maximum payload size or 4 KB boundaries and read splits at maximum read request size or 4 KB boundaries.</TELI:description>
@@ -201,7 +201,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT0_AVG_RD_LAT" sampleGroup="QAT0_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="15">
+		<TELI:T_AggregatorSample sampleName="QAT0_AVG_RD_LAT" sampleGroup="QAT0_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="14">
 			<TELI:description>Average read latency across all rings of QAT device 0.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -212,7 +212,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT0_AVG_GP_LAT" sampleGroup="QAT0_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="16">
+		<TELI:T_AggregatorSample sampleName="QAT0_AVG_GP_LAT" sampleGroup="QAT0_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="15">
 			<TELI:description>Average get-to-put latency across all rings of QAT device 0.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -223,7 +223,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT0_AVG_PAGE_REQ_LAT" sampleGroup="QAT0_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="17">
+		<TELI:T_AggregatorSample sampleName="QAT0_AVG_PAGE_REQ_LAT" sampleGroup="QAT0_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="16">
 			<TELI:description>Average page-request latency across all rings of QAT device 0.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -234,7 +234,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT0_AVG_TRANS_LAT" sampleGroup="QAT0_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="18">
+		<TELI:T_AggregatorSample sampleName="QAT0_AVG_TRANS_LAT" sampleGroup="QAT0_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="17">
 			<TELI:description>Average translation latency across all rings of QAT device 0.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -245,7 +245,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_PRT_TRANS_CNT" sampleGroup="QAT1_TL_PRT_TRANS_CNT_MAX_RD_LAT" datatypeIDREF="tqat_counter" sampleID="19">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_PRT_TRANS_CNT" sampleGroup="QAT1_TL_PRT_TRANS_CNT_MAX_RD_LAT" datatypeIDREF="tqat_counter" sampleID="18">
 			<TELI:description>Count of PCIe partial transactions across all rings of QAT device 1. Counts write splits at maximum payload size or 4 KB boundaries and read splits at maximum read request size or 4 KB boundaries.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -256,7 +256,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_MAX_RD_LAT" sampleGroup="QAT1_TL_PRT_TRANS_CNT_MAX_RD_LAT" datatypeIDREF="tqat_latency" sampleID="20">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_MAX_RD_LAT" sampleGroup="QAT1_TL_PRT_TRANS_CNT_MAX_RD_LAT" datatypeIDREF="tqat_latency" sampleID="19">
 			<TELI:description>Maximum read latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -267,7 +267,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_RD_LAT_ACC" sampleGroup="QAT1_TL_RD_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="21">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_RD_LAT_ACC" sampleGroup="QAT1_TL_RD_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="20">
 			<TELI:description>Read latency accumulator for QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -278,7 +278,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency_acc</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_RD_CMPL_CNT" sampleGroup="QAT1_TL_RD_CMPL_CNT_MAX_GP_LAT" datatypeIDREF="tqat_counter" sampleID="22">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_RD_CMPL_CNT" sampleGroup="QAT1_TL_RD_CMPL_CNT_MAX_GP_LAT" datatypeIDREF="tqat_counter" sampleID="21">
 			<TELI:description>Count of read transactions across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -289,7 +289,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_MAX_GP_LAT" sampleGroup="QAT1_TL_RD_CMPL_CNT_MAX_GP_LAT" datatypeIDREF="tqat_latency" sampleID="23">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_MAX_GP_LAT" sampleGroup="QAT1_TL_RD_CMPL_CNT_MAX_GP_LAT" datatypeIDREF="tqat_latency" sampleID="22">
 			<TELI:description>Maximum get-to-put latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -300,7 +300,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_GP_LAT_ACC" sampleGroup="QAT1_TL_GP_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="24">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_GP_LAT_ACC" sampleGroup="QAT1_TL_GP_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="23">
 			<TELI:description>Get-to-put latency accumulator across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -311,7 +311,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency_acc</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_ME_PUT_CNT" sampleGroup="QAT1_TL_ME_PUT_CNT_BW_IN" datatypeIDREF="tqat_counter" sampleID="25">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_ME_PUT_CNT" sampleGroup="QAT1_TL_ME_PUT_CNT_BW_IN" datatypeIDREF="tqat_counter" sampleID="24">
 			<TELI:description>Count of put operations across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -322,7 +322,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_BW_IN" sampleGroup="QAT1_TL_ME_PUT_CNT_BW_IN" datatypeIDREF="tqat_bandwidth" sampleID="26">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_BW_IN" sampleGroup="QAT1_TL_ME_PUT_CNT_BW_IN" datatypeIDREF="tqat_bandwidth" sampleID="25">
 			<TELI:description>PCIe write bandwidth metric across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -333,7 +333,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_bandwidth</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_BW_OUT" sampleGroup="QAT1_TL_BW_OUT_AT_PAGE_REQ_CNT" datatypeIDREF="tqat_bandwidth" sampleID="27">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_BW_OUT" sampleGroup="QAT1_TL_BW_OUT_AT_PAGE_REQ_CNT" datatypeIDREF="tqat_bandwidth" sampleID="26">
 			<TELI:description>PCIe read bandwidth metric across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -344,7 +344,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_bandwidth</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_PAGE_REQ_CNT" sampleGroup="QAT1_TL_BW_OUT_AT_PAGE_REQ_CNT" datatypeIDREF="tqat_counter" sampleID="28">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_PAGE_REQ_CNT" sampleGroup="QAT1_TL_BW_OUT_AT_PAGE_REQ_CNT" datatypeIDREF="tqat_counter" sampleID="27">
 			<TELI:description>Count of page requests across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -355,7 +355,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_PAGE_REQ_LAT_ACC" sampleGroup="QAT1_TL_AT_PAGE_REQ_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="29">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_PAGE_REQ_LAT_ACC" sampleGroup="QAT1_TL_AT_PAGE_REQ_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="28">
 			<TELI:description>Page-request latency accumulator across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -366,7 +366,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency_acc</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_TRANS_LAT_ACC" sampleGroup="QAT1_TL_AT_TRANS_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="30">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_TRANS_LAT_ACC" sampleGroup="QAT1_TL_AT_TRANS_LAT_ACC" datatypeIDREF="tqat_latency_acc" sampleID="29">
 			<TELI:description>Translation latency accumulator across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -377,7 +377,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency_acc</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_TRANS_LAT_CNT" sampleGroup="QAT1_TL_AT_TRANS_LAT_CNT_MAX_UTLB_USED" datatypeIDREF="tqat_counter" sampleID="31">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_TRANS_LAT_CNT" sampleGroup="QAT1_TL_AT_TRANS_LAT_CNT_MAX_UTLB_USED" datatypeIDREF="tqat_counter" sampleID="30">
 			<TELI:description>Translation latency count across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -388,7 +388,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_MAX_UTLB_USED" sampleGroup="QAT1_TL_AT_TRANS_LAT_CNT_MAX_UTLB_USED" datatypeIDREF="tqat_max_utlb_used" sampleID="32">
+		<TELI:T_AggregatorSample sampleName="QAT1_TL_AT_MAX_UTLB_USED" sampleGroup="QAT1_TL_AT_TRANS_LAT_CNT_MAX_UTLB_USED" datatypeIDREF="tqat_max_utlb_used" sampleID="31">
 			<TELI:description>Maximum reported uTLB usage for QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -399,7 +399,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>passthru</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_AVG_RD_LAT" sampleGroup="QAT1_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="34">
+		<TELI:T_AggregatorSample sampleName="QAT1_AVG_RD_LAT" sampleGroup="QAT1_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="32">
 			<TELI:description>Average read latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -410,7 +410,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_AVG_GP_LAT" sampleGroup="QAT1_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="35">
+		<TELI:T_AggregatorSample sampleName="QAT1_AVG_GP_LAT" sampleGroup="QAT1_AVG_RD_LAT_GP_LAT" datatypeIDREF="tqat_latency" sampleID="33">
 			<TELI:description>Average get-to-put latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -421,7 +421,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_AVG_PAGE_REQ_LAT" sampleGroup="QAT1_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="36">
+		<TELI:T_AggregatorSample sampleName="QAT1_AVG_PAGE_REQ_LAT" sampleGroup="QAT1_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="34">
 			<TELI:description>Average page-request latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
@@ -432,7 +432,7 @@
 			</TransFormInputs>
 			<TELI:transformREF>qat_latency</TELI:transformREF>
 		</TELI:T_AggregatorSample>
-		<TELI:T_AggregatorSample sampleName="QAT1_AVG_TRANS_LAT" sampleGroup="QAT1_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="37">
+		<TELI:T_AggregatorSample sampleName="QAT1_AVG_TRANS_LAT" sampleGroup="QAT1_AVG_PAGE_REQ_LAT_TRANS_LAT" datatypeIDREF="tqat_latency" sampleID="35">
 			<TELI:description>Average translation latency across all rings of QAT device 1.</TELI:description>
 			<TELI:SampleType>Snapshot</TELI:SampleType>
 			<TransFormInputs xmlns="http://schemas.intel.com/telemetry/base/common">
