@@ -4,7 +4,7 @@ This repository contains Intel PMT Receiver and an example of custom OpenTelemet
 
 ## Required Go version
 
-This package was developed and tested with Go 1.24.4
+This package was developed and tested with Go 1.26
 https://go.dev/dl/
 
 For Linux installation:
@@ -12,7 +12,7 @@ For Linux installation:
 
 ## How to build
 
-Download the OpenTelemetry Collector Builder from [opentelemetry-collector-releases repository](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/). Currently this code is tested with ocb v0.134.0 [OCB on Windows x86_64](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv0.134.0/ocb_0.134.0_windows_amd64.exe) and [OCB for Linux x86_64](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv0.134.0/ocb_0.134.0_linux_amd64)
+Download the OpenTelemetry Collector Builder from [opentelemetry-collector-releases repository](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/). Currently this code is tested with ocb v0.167.0 [OCB on Windows x86_64](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv0.167.0/ocb_0.167.0_windows_amd64.exe) and [OCB for Linux x86_64](https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/cmd%2Fbuilder%2Fv0.167.0/ocb_0.167.0_linux_amd64)
 
 If you want to run it with a different version of ocb you might need to change versions of dependencies in *build-config.yaml*.
 When building on Windows, add the .exe suffix to the output file name in build-config.yaml (under dist->name)
@@ -26,7 +26,7 @@ cd tools/otel
 /path_to_ocb/ocb_exec --config build-config.yaml
 ```
 
-Compilation process can take a few minutes. If you want to make it faster, remove unused dependencies from *build-config.yaml*
+The *build-config.yaml* file lists only the components that the example configurations use. Add other components there if you need them.
 
 It will create a folder named *build* with some generated Go files. It then pulls the required dependencies and compiles an executable named *otelcol-pmt*.
 
